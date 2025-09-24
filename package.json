@@ -1,0 +1,38 @@
+{
+  "name": "depth-cleaner-cli",
+  "version": "1.0.0",
+  "description": "it deletes files/folders permanently as per depth",
+  "main": "index.js",
+  "bin": {
+  "depth-cleaner": "./index.js"
+},
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cinfinit/depth-cleaner-cli.git"
+  },
+  "keywords": [
+    "cli",
+    "depth-cleaner",
+    "depth-cleanner-cli",
+    "cleanup",
+    "cleaner",
+    "recursive",
+    "depth",
+    "file-system",
+    "project-cleanup",
+    "temp-file-cleanup",
+    "node-modules-cleanup",
+    "build-artifacts-cleanup",
+    "logs-cleanup","cache-cleanup","tooling",
+    "automation"
+  ],
+  "author": "cinfinit",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/cinfinit/depth-cleaner-cli/issues"
+  },
+  "homepage": "https://github.com/cinfinit/depth-cleaner-cli#readme"
+}
